@@ -9,4 +9,4 @@ For your convenience, this page is just the entry point to the remaining usage d
 * [Test descriptors queries](test-descriptors-queries);
 * [Test plans queries](test-plans-queries);
 * [Test results queries](test-results-queries);
-* [Other endpoints](other-endpoints);
+* [Other endpoints](other-endpoints).
