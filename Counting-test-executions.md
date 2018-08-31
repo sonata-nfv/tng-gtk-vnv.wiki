@@ -1,0 +1,1 @@
+This feature is related to [issue#29](Provide an endpoint returning the number a given test has been executed #29)
